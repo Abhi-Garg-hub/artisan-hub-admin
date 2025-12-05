@@ -7,6 +7,7 @@ import { AdminLayout } from "@/components/layout/AdminLayout";
 import Dashboard from "./pages/Dashboard";
 import Approvals from "./pages/Approvals";
 import ProductsSellers from "./pages/ProductsSellers";
+import ProductsCatalog from "./pages/ProductsCatalog";
 import Orders from "./pages/Orders";
 import Hotels from "./pages/Hotels";
 import Festivals from "./pages/Festivals";
@@ -33,7 +34,7 @@ const App = () => (
             <Route path="/approvals/reverification" element={<Approvals />} />
             <Route path="/products-sellers" element={<ProductsSellers />} />
             <Route path="/products-sellers/sellers" element={<ProductsSellers />} />
-            <Route path="/products-sellers/catalog" element={<ProductsSellers />} />
+            <Route path="/products-sellers/catalog" element={<ProductsCatalog />} />
             <Route path="/products-sellers/communication" element={<ProductsSellers />} />
             <Route path="/orders" element={<Orders />} />
             <Route path="/orders/audit" element={<Orders />} />
